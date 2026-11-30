@@ -1,0 +1,5 @@
+Class,Best threshold,F1 at best,F1 at 0.25,Recall at best,Recall at 0.25
+trafficlight,0.52,0.836,0.81,0.781,0.8
+stop,0.8,0.978,0.927,0.962,0.962
+speedlimit,0.12,0.994,0.992,1.0,0.994
+crosswalk,0.37,0.963,0.953,0.929,0.929

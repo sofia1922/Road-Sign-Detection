@@ -1,0 +1,7 @@
+Split,Option,Correct,Missed,False detections,Precision,Recall,F1,Traffic lights found
+val,Default 0.25,225,9,10,0.957,0.962,0.959,18/23
+val,Single best 0.37,224,10,7,0.97,0.957,0.963,18/23
+val,Per class,223,11,6,0.974,0.953,0.963,17/23
+test,Default 0.25,123,10,2,0.984,0.925,0.953,12/18
+test,Single best 0.37,123,10,1,0.992,0.925,0.957,12/18
+test,Per class,123,10,3,0.976,0.925,0.95,12/18

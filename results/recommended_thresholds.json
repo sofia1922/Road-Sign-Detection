@@ -1,0 +1,9 @@
+{
+  "option": "Single best 0.37",
+  "thresholds": {
+    "trafficlight": 0.37,
+    "stop": 0.37,
+    "speedlimit": 0.37,
+    "crosswalk": 0.37
+  }
+}
