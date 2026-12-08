@@ -15,6 +15,34 @@
 
 ---
 
+## Локальний запуск
+
+Команди нижче розраховані на Python 3.13. Ваги моделі `models/best.pt` уже є в репозиторії. Під час першого встановлення `pip` завантажить залежності, зокрема PyTorch.
+
+### Windows (PowerShell)
+
+```powershell
+git clone https://github.com/sofia1922/Road-Sign-Detection.git
+cd Road-Sign-Detection
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m streamlit run app.py
+```
+
+### macOS або Linux
+
+```bash
+git clone https://github.com/sofia1922/Road-Sign-Detection.git
+cd Road-Sign-Detection
+python3.13 -m venv .venv
+./.venv/bin/python -m pip install -r requirements.txt
+./.venv/bin/python -m streamlit run app.py
+```
+
+Відкрийте адресу, яку виведе Streamlit (зазвичай `http://localhost:8501`), і завантажте фото для розпізнавання.
+
+---
+
 ## 📊 Датасет
 
 Використано датасет [Road Sign Detection (Kaggle)](https://www.kaggle.com/datasets/andrewmvd/road-sign-detection).
